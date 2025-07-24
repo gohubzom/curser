@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">محاسبة الملابس</string>
+    <string name="quantity_label">عدد القطع:</string>
+    <string name="numbers_label">الأرقام:</string>
+    <string name="sizes_label">مقاسات الملابس:</string>
+    <string name="send_button">إرسال</string>
+    <string name="report_title">تقرير المقاسات</string>
+    <string name="back_button">رجوع</string>
+    <string name="size_xs">XS</string>
+    <string name="size_s">S</string>
+    <string name="size_m">M</string>
+    <string name="size_l">L</string>
+    <string name="size_xl">XL</string>
+    <string name="size_xxl">XXL</string>
+    <string name="total_pieces">إجمالي القطع:</string>
+    <string name="input_hint">أدخل هنا...</string>
+    <string name="quantity_hint">عدد القطع</string>
+    <string name="number_hint">رقم</string>
+    <string name="size_count">عدد القطع: %d</string>
+    <string name="please_fill_quantity">يرجى إدخال عدد القطع</string>
+    <string name="please_fill_sizes">يرجى إدخال المقاسات</string>
+    <string name="data_saved">تم حفظ البيانات بنجاح</string>
+</resources>
