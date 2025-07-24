@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إدارة إنتاج الملابس</string>
+    <string name="quantity_label">عدد القطع:</string>
+    <string name="numbers_label">الأرقام:</string>
+    <string name="sizes_label">مقاسات الملابس:</string>
+    <string name="size_xs">XS</string>
+    <string name="size_s">S</string>
+    <string name="size_m">M</string>
+    <string name="size_l">L</string>
+    <string name="size_xl">XL</string>
+    <string name="size_xxl">XXL</string>
+    <string name="send_button">إرسال</string>
+    <string name="summary_title">ملخص الإنتاج</string>
+    <string name="total_pieces">إجمالي القطع:</string>
+    <string name="size_breakdown">توزيع المقاسات:</string>
+    <string name="back_button">العودة</string>
+    <string name="clear_button">مسح البيانات</string>
+    <string name="number_hint">رقم</string>
+    <string name="quantity_hint">أدخل العدد</string>
+</resources>
